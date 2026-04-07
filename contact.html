@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contact-card">
+  <h2>Contact Us</h2>
+
+  <input type="text" id="name" placeholder="Name">
+  <input type="email" id="email" placeholder="Email">
+  <textarea placeholder="Message"></textarea>
+
+  <button onclick="sendbtn()">Send</button>
+  <a href="index.html" class="contact-link">Back to Home</a>
+</div>
+<script>
+    function sendbtn(){
+        let name = document.getElementById("name").value.trim();
+        let eamil = document.getElementById("email").value.trim();
+        if (name === "" || email === "")
+        {
+            alert("Please fill name");
+        }else{
+        alert("Message sent successfully!");
+        this.reset;
+    }
+    }
+</script>
+</body>
+</html>

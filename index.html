@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CodeArena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="main-card">
+    <h1 class="app-title">Code Arena</h1>
+    <h2>Select Language</h2>
+
+    <div class="lang-grid">
+      <div class="lang-card" onclick="startQuiz('python')">
+        <div class="icon">🐍</div>
+        <h3>Python</h3>
+        <button>Start Quiz</button>
+      </div>
+
+      <div class="lang-card" onclick="startQuiz('java')">
+        <div class="icon">☕</div>
+        <h3>Java</h3>
+        <button>Start Quiz</button>
+      </div>
+
+      <div class="lang-card" onclick="startQuiz('javascript')">
+        <div class="icon">⚡</div>
+        <h3>JavaScript</h3>
+        <button>Start Quiz</button>
+      </div>
+    </div>
+
+    <a href="contact.html" class="contact-link">Contact</a>
+  </div>
+</div>
+
+<script>
+function startQuiz(lang){
+  localStorage.setItem("language", lang);
+  window.location.href = "quiz.html";
+}
+</script>
+
+</body>
+</html>

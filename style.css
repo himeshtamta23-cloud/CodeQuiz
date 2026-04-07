@@ -1,0 +1,229 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  height:100vh;
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+
+/* ===== CONTAINERS ===== */
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+.app-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #3fbefe;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+/* ===== MAIN CARD ===== */
+.main-card, .quiz-card, .result-card, .contact-card{
+  background:#020617;
+  padding:35px;
+  border-radius:18px;
+  width:480px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.8);
+  text-align:center;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* ===== GRID ===== */
+.lang-grid{
+  display:flex;
+  justify-content:space-between;
+  margin-top:25px;
+}
+
+/* ===== LANGUAGE CARD ===== */
+.lang-card{
+  width:30%;
+  background:#0f172a;
+  padding:20px 10px;
+  border-radius:14px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.7);
+  transition:0.3s;
+  cursor:pointer;
+  text-align:center;
+}
+
+.lang-card:hover{
+  transform:translateY(-8px) scale(1.03);
+  box-shadow:0 12px 30px rgba(56,189,248,0.6);
+  background:#1e293b;
+}
+
+.lang-card h3{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+.icon{
+  font-size:38px;
+  margin-bottom:8px;
+  transition:transform 0.3s;
+}
+
+.lang-card:hover .icon{
+  transform:scale(1.2);
+}
+
+/* ===== BUTTONS ===== */
+button{
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+  background:#38bdf8;
+  color:#020617;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.15s;
+}
+
+button:hover{
+  box-shadow:0 0 15px rgba(56,189,248,0.8);
+}
+
+button:active{
+  transform:scale(0.95);
+}
+
+/* ===== CONTACT LINK ===== */
+.contact-link{
+  display:block;
+  margin-top:20px;
+  color:#38bdf8;
+  text-decoration:none;
+}
+
+.contact-link:hover{
+  text-decoration:underline;
+}
+
+/* ===== QUIZ ===== */
+.options{
+  margin-top:20px;
+}
+
+.option{
+  width:100%;
+  margin:10px 0;
+  padding:12px;
+  background:#38bdf8;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-card input,
+.contact-card textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:none;
+  background:#1e293b;
+  color:white;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(25px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+/* ===== QUIZ PAGE UI ===== */
+
+.quiz-page{
+  width:100%;
+  height:100vh;
+  background:#1f1f1f;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:40px;
+}
+
+.quiz-box{
+  max-width:800px;
+  margin:auto;
+}
+
+.question{
+  font-size:26px;
+  margin-bottom:30px;
+  color:white;
+  line-height:1.4;
+}
+
+/* OPTIONS */
+.options{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.option{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:15px;
+  border-radius:12px;
+  border:2px solid #333;
+  background:#2b2b2b;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.option span{
+  background:#0ea5e9;
+  color:black;
+  border-radius:6px;
+  padding:6px 12px;
+  font-weight:bold;
+}
+
+.option:hover{
+  border-color:#0ea5e9;
+}
+
+.option.selected{
+  background:#0ea5e9;
+  color:black;
+}
+
+/* SUBMIT BUTTON */
+#submitBtn{
+  width:100%;
+  padding:18px;
+  border:none;
+  border-radius:12px;
+  background:#0ea5e9;
+  color:black;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+#submitBtn:hover{
+  background:#38bdf8;
+}
